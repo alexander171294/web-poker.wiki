@@ -10,7 +10,7 @@ First concepts:
 Sencond instructions:
 
 * [Configure the lobby (DB, ports, and others).](https://github.com/alexander171294/web-poker/wiki/Configure-the-lobby)
-* Configure one/various tables (Ports, and connections).
+* [Configure one/various tables (Ports, and connections).](https://github.com/alexander171294/web-poker/wiki/Configure-Frontend)
 * Configure the frontend.
 
 Third build, run and deploy:
