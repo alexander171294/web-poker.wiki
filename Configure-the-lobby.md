@@ -40,6 +40,20 @@ here put the password as the next example:
 
 ´spring.datasource.password=mypasswordhere´
 
+## Create tables:
+
+You not need to make tables importing or manually, only you need uncomment this line:
+
+´spring.jpa.hibernate.ddl-auto=create´
+
+And comment this:
+
+´spring.jpa.hibernate.ddl-auto=none´
+
+Then run the project, and spring/hibernate make the tables for you, but attention!, read the next warning:
+
+**WARNING! If you do not comment ddl-auto = create, every run hibernate erases the database and rebuilds it.**
+
 ## Other data:
 
 ### Port:
