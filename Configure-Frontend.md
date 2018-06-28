@@ -1,5 +1,11 @@
 # Frontend Run:
 
+Warning!: originally the frontend is created with tns schematics for angular (in the pokerclient folder), but i have a issue opened in the source repository because int work: https://github.com/NativeScript/nativescript-schematics/issues/28
+
+For now, i'm using the frontend in angular only (in the folder: ng-poker).
+
+## requirements
+
 You need install the dependencies (npm, angular, nativescript), this is explained in the readme but resuming:
 
 ´npm i -g @angular/cli´
