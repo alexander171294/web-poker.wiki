@@ -26,29 +26,29 @@ You need installed mysql server in your own pc or server where the server will r
 
 In the file src/main/resources/application.properties you can configure mysql data, the next lines:
 
-´spring.datasource.url=jdbc:mysql://localhost:3306/test´
+`spring.datasource.url=jdbc:mysql://localhost:3306/test`
 
 test is the database.
 
-´spring.datasource.username=root´
+`spring.datasource.username=root`
 
 root is the username of the connection.
 
-´spring.datasource.password=´
+`spring.datasource.password=`
 
 here put the password as the next example:
 
-´spring.datasource.password=mypasswordhere´
+`spring.datasource.password=mypasswordhere`
 
 ## Create tables:
 
 You not need to make tables importing or manually, only you need uncomment this line:
 
-´spring.jpa.hibernate.ddl-auto=create´
+`spring.jpa.hibernate.ddl-auto=create`
 
 And comment this:
 
-´spring.jpa.hibernate.ddl-auto=none´
+`spring.jpa.hibernate.ddl-auto=none`
 
 Then run the project, and spring/hibernate make the tables for you, but attention!, read the next warning:
 
