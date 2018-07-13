@@ -1,8 +1,10 @@
 # Frontend Run:
 
-Warning!: originally the frontend is created with tns schematics for angular (in the pokerclient folder), but i have a issue opened in the source repository because int work: https://github.com/NativeScript/nativescript-schematics/issues/28
+~~Warning!: originally the frontend is created with tns schematics for angular (in the pokerclient folder), but i have a issue opened in the source repository because int work: https://github.com/NativeScript/nativescript-schematics/issues/28~~
 
-For now, i'm using the frontend in angular only (in the folder: ng-poker).
+~~For now, i'm using the frontend in angular only (in the folder: ng-poker).~~
+
+The people of Telerik fixed issue of nativescript schematic, and now i integrated the angular proyect to shared proyect with nativescript for mobile native version (nativescript is "react native" of angular).
 
 ## requirements
 
