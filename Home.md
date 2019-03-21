@@ -1,6 +1,11 @@
 Welcome to the web-poker wiki!
 
-In first instance, i try to explain how to configure an run the proyect in simple topics,
+In first instance, i try to explain how to configure an run the proyect in simple topics.
+
+We written an RFC document with intent to clear out the structure of lobby/rooms controls.
+
+[You can see it here](https://docs.google.com/document/d/1gBXpZ4h8RLj_pJVv9hG6ApM5y0AJc0k10xR1c9yYKWg/edit?usp=sharing)
+[Spanish version](https://docs.google.com/document/d/1l1gP2jEycPqCoYrP-loGGLYfkEbfKFVbOzOFcYMtkMU/edit?usp=sharing)
 
 First concepts:
 
