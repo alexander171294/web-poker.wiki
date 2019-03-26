@@ -7,6 +7,12 @@ We written an RFC document with intent to clear out the structure of lobby/rooms
 [You can see it here](https://docs.google.com/document/d/1gBXpZ4h8RLj_pJVv9hG6ApM5y0AJc0k10xR1c9yYKWg/edit?usp=sharing) Or 
 [Spanish version](https://docs.google.com/document/d/1l1gP2jEycPqCoYrP-loGGLYfkEbfKFVbOzOFcYMtkMU/edit?usp=sharing)
 
+Persistence database structure (this is first approach):
+
+![diagram](https://i.imgur.com/GxrLnTJ.png)
+
+[https://imgur.com/GxrLnTJ](Imgur hosted)
+
 First concepts:
 
 * How work the backend
