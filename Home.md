@@ -11,7 +11,7 @@ Persistence database structure (this is first approach):
 
 ![diagram](https://i.imgur.com/GxrLnTJ.png)
 
-[https://imgur.com/GxrLnTJ](Imgur hosted)
+[Imgur hosted](https://imgur.com/GxrLnTJ)
 
 First concepts:
 
