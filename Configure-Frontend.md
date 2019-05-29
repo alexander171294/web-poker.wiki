@@ -1,7 +1,7 @@
 # Frontend Angular:
 
 We work with Visual Studio Code (its free, you can download from https://code.visualstudio.com/).
-Initially the angular project is in frontend/webclient, open in vscode.
+Initially the angular project is in frontend/webclient, open it in vscode.
 
 ## Requirements
 
