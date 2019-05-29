@@ -15,7 +15,7 @@ Persistence database structure (this is first approach):
 
 First concepts:
 
-* How work the backend
+* [How to work the backend](https://github.com/alexander171294/web-poker/wiki/How-work-backend)
 * How work the frontend
 
 Sencond instructions:
