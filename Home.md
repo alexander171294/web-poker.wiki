@@ -31,6 +31,6 @@ Third build, run and deploy:
 * How to build and deploy tables.
 * How to check and maintain the network working.
 
-Step by step i write this guide in parallel with the the code is writed.
+Step by step i write this guide in parallel with the the code is writen.
 
 Sorry for my bad english.
