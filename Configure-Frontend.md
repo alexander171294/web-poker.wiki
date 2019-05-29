@@ -3,7 +3,7 @@
 We work with Visual Studio Code (its free, you can download from https://code.visualstudio.com/).
 Initially the angular project is in frontend/webclient, open in vscode.
 
-## requirements
+## Requirements
 
 You need install the dependencies (npm, angular), this is explained in the readme but resuming:
 
