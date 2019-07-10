@@ -1,3 +1,5 @@
+### Introduction
+
 Welcome to the web-poker wiki!
 
 In first instance, i try to explain how to configure an run the proyect in simple topics.
@@ -16,6 +18,8 @@ Persistence database structure (this is first approach):
 ![diagram](https://i.imgur.com/GxrLnTJ.png)
 
 [Imgur hosted](https://imgur.com/GxrLnTJ)
+
+### Concepts
 
 First concepts:
 
