@@ -73,8 +73,34 @@ https://hub.docker.com/repository/docker/alexander171294/web-poker-orchestrator
 
 ## RoomServer
 
+This service represent a Sit n' Go room with one table, if you want to add tables, only need is instantiate another room server in another port.
+
 ### Ports
+
+| Name | Port | Reason |
+| --- | --- | --- |
+| HTTP | 8081 | Exposing Websocket Endpoint |
 
 ### Parameters
 
+| Name | Default value | Values | Description |
+| --- | --- | --- | --- |
+| SERVER_PORT | 8082 | | The port used by backend for expose http endpoints |
+| CONFIG_FILE | /home/roompoker/dataSave | | The location of signup room to orchestrator info. |
+| LOGGING_LEVEL | [log4j levels](https://javapapers.com/log4j/log4j-levels/) | | Output logging level |
+| ROOM_NAME | Probando Room | | The name of the room in lobby list. |
+| **ACCESS_PASSWORD** | 389874125 | | This is for re-login room server in orchestrator |
+| SECURITY_TOKEN | | | ? |
+| MAX_PLAYERS | 10 | | Max player in this table, (we suggest you don't change this value in ALPHA versions because the frontend doesn't support this parameter) |
+| DESCRIPTION | Testing server, description | | Description of this room (for example for detail game mode in the future). |
+| MIN_CHIPS_FOR_ACCESS | 250 | [number] | Minimum chips to deposit in room |
+| SERVER_PUBLIC_IP | 127.0.0.1 | [IPv4] | The public ip of this server for accesing |
+| **RECOVERY_EMAIL** | yourrecoveremail@gmail.com | [email] | If you restart the server and loss the password you can use this email for recover access |
+| **ORCHESTRATOR_LISTEN_PORT** | 8045 | | The socket port of orchestrator |
+| **ORCHESTRATOR_IP** | 127.0.0.1 | [IPv4] | The internal orchestrator ip for server-to-server connection |
+
 ### Example
+
+`docker run --name room-poker --env ORCHESTRATOR_IP="192.168.1.189" -p 8081:8081 -it alexander171294/web-poker-room`
+
+https://hub.docker.com/repository/docker/alexander171294/web-poker-room
