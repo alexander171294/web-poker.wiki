@@ -106,3 +106,12 @@ _**In the future we move the parameters in bold font to Docker Secrets.**_
 `docker run --name room-poker --env ORCHESTRATOR_IP="192.168.1.189" -p 8081:8081 -it alexander171294/web-poker-room`
 
 https://hub.docker.com/repository/docker/alexander171294/web-poker-room
+
+## Client
+
+We recommend you rebuild the client (changing environment.prod.ts file) and don't use the docker image, but for debug purposes you can use it:
+
+`docker run --name poker-client -p 80:80 -it alexander171294/web-poker-client`
+
+This image point to: http://web-poker.tandilserver.com:8083/ then for use local you need to edit hosts file (in linux /etc/hosts) to add the web-poker.tandilserver.com domain.
+
