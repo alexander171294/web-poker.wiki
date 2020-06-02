@@ -18,6 +18,16 @@ First of all, we recommend to you create an instance of mysql, for example:
 | --- | --- | --- | --- |
 | SERVER_PORT | 8083 | | The port used by backend |
 | LOGGING_LEVEL | WARN | [log4j levels](https://javapapers.com/log4j/log4j-levels/) | Output logging level |
+| FLYWAY | true | true, false | Autogenerate database using migration scripts |
+| **SMTP** | smtp.gmail.com |  | Smtp server for mails |
+| **EMAIL** | web.poker@tandilserver.com |  | Email account |
+| **EMAIL_PASSWORD** | your password |  | Email password |
+| DB_URL | jdbc:mysql://127.0.0.1:3307/poker?autoReconnect=true | JDBC Connection URL | Database location |
+| **DB_USERNAME** | root |  | The user of database |
+| **DB_PASSWORD** | your password |  | The password of database |
+| **CORS** | http://localhost:4200 |  | Allowed frontend domain |
+
+In the future we move the parameters in bold font to Docker Secrets.
 
 ### Example
 
