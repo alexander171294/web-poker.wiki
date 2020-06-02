@@ -6,7 +6,9 @@ First of all, we recommend to you create an instance of mysql, for example:
 
 ## Api Server
 
-This service, expose an api to frontend login/signup/lobby and security protocols.
+This service, expose an api to frontend login/signup/lobby and security protocols. We recomend to start this service first (you can instatiate more than one and balance load over kubernetes platform for example without problem) because this have a migration system for create database (Flyway).
+
+In multi-instance mode we recommend disable flyway migration once the database is created.
 
 ### Ports
 
