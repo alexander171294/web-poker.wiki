@@ -8,7 +8,16 @@ First of all, we recommend to you create an instance of mysql, for example:
 
 ### Ports
 
+| Name | Port | Reason |
+| --- | --- | --- |
+| RestApi | 8083 | Exposing rest api |
+
 ### Parameters
+
+| Name | Default value | Values | Description |
+| --- | --- | --- | --- |
+| SERVER_PORT | 8083 | | The port used by backend |
+| LOGGING_LEVEL | WARN | [log4j levels](https://javapapers.com/log4j/log4j-levels/) | Output logging level |
 
 ### Example
 
