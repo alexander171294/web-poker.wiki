@@ -1,3 +1,5 @@
+> **WARNING** the actual image is in Alpha version, that minds isn't prepared for production environment, we suggest you wait for beta release, the actual version is fulled by bugs and feature pendings.
+
 # Backend
 
 First of all, we recommend to you create an instance of mysql, for example:
