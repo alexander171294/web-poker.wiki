@@ -37,7 +37,14 @@ In the future we move the parameters in bold font to Docker Secrets.
 
 ### Ports
 
+| Name | Port | Reason |
+| --- | --- | --- |
+| HTTP | 8082 | Exposing Http services |
+| HTTP | 8045 | Exposing Socket services |
+
 ### Parameters
+
+
 
 ### Example
 
