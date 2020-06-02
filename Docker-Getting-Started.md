@@ -37,6 +37,8 @@ _**In the future we move the parameters in bold font to Docker Secrets.**_
 
 `docker run --name apiServer --env DB_URL="jdbc:mysql://192.168.1.189:3307/poker?autoReconnect=true&useSSL=false" -p 8083:8083 -it alexander171294/web-poker-api:latest`
 
+https://hub.docker.com/repository/docker/alexander171294/web-poker-api
+
 ## Orchestrator
 
 This service is for registry and handle room servers.
@@ -66,6 +68,8 @@ _**In the future we move the parameters in bold font to Docker Secrets.**_
 ### Example
 
 `docker run --name orchestrator --env DB_URL="jdbc:mysql://192.168.1.189:3307/poker?autoReconnect=true&useSSL=false" -p 8082:8082 -p 8045:8045 -it alexander171294/web-poker-orchestrator`
+
+https://hub.docker.com/repository/docker/alexander171294/web-poker-orchestrator
 
 ## RoomServer
 
