@@ -2,15 +2,15 @@
 
 # Backend
 
-First of all, we recommend to you create an instance of mysql, for example:
+First of all, suggest you create an instance of mysql, for example:
 
 `docker run -d -p 3307:3306 --name mysql-db -e MYSQL_ROOT_PASSWORD=321654987 -e MYSQL_DATABASE=poker mysql`
 
 ## Api Server
 
-This service, expose an api to frontend login/signup/lobby and security protocols. We recomend to start this service first (you can instatiate more than one and balance load over kubernetes platform for example without problem) because this have a migration system for create database (Flyway).
+This service, expose an api to frontend login/signup/lobby and security protocols. We suggest start this service first (you can instatiate more than one and balance load over kubernetes platform for example without problem) because this have a migration system for create database (Flyway).
 
-In multi-instance mode we recommend disable flyway migration once the database is created.
+In multi-instance mode we suggest you disable flyway migration once the database is created.
 
 ### Ports
 
