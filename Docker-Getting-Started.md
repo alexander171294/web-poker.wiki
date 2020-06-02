@@ -28,7 +28,7 @@ In multi-instance mode we recommend disable flyway migration once the database i
 | **EMAIL_PASSWORD** | your password |  | Email password |
 | DB_URL | jdbc:mysql://127.0.0.1:3307/poker?autoReconnect=true | JDBC Connection URL | Database location |
 | **DB_USERNAME** | root |  | The user of database |
-| **DB_PASSWORD** | your password |  | The password of database |
+| **DB_PASSWORD** | 321654987 |  | The password of database |
 | CORS | http://localhost:4200 |  | Allowed frontend domain |
 
 _**In the future we move the parameters in bold font to Docker Secrets.**_
@@ -39,6 +39,8 @@ _**In the future we move the parameters in bold font to Docker Secrets.**_
 
 ## Orchestrator
 
+This service is for registry and handle room servers.
+
 ### Ports
 
 | Name | Port | Reason |
@@ -48,7 +50,16 @@ _**In the future we move the parameters in bold font to Docker Secrets.**_
 
 ### Parameters
 
-
+| Name | Default value | Values | Description |
+| --- | --- | --- | --- |
+| SERVER_PORT | 8082 | | The port used by backend for expose http endpoints |
+| LOGGING_LEVEL | [log4j levels](https://javapapers.com/log4j/log4j-levels/) | | Output logging level |
+| CORE_POOL_SIZE | 4 | [number > 0] | Quantity of threads to handle rooms requests |
+| MAX_POOL_SIZE | 10 | [number] | Max thread of pool before queuing. |
+| ORCHESTRATOR_LISTEN_PORT | 8045 | | Port of socket listen. |
+| **DB_URL** | jdbc:mysql://127.0.0.1:3307/poker?autoReconnect=true | | JDBC Database url connection |
+| **DB_USERNAME** | root | | username of database |
+| **DB_PASSWORD** | 321654987 | | password of database |
 
 ### Example
 
