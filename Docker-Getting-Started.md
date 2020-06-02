@@ -1,4 +1,4 @@
-> **WARNING** the current image is in Alpha version, that means isn't prepared for production environment, we suggest you wait for beta release, the current version is fulled by bugs and feature pendings.
+> **WARNING** the current image is in Alpha version, wich means isn't prepared for production environment, we suggest you wait for beta release, the current version is fulled by bugs and feature pendings.
 
 # Backend
 
