@@ -31,6 +31,8 @@ In the future we move the parameters in bold font to Docker Secrets.
 
 ### Example
 
+`docker run --name apiServer --env DB_URL="jdbc:mysql://192.168.1.189:3307/poker?autoReconnect=true&useSSL=false" -p 8083:8083 -it alexander171294/web-poker-api:latest`
+
 ## Orchestrator
 
 ### Ports
