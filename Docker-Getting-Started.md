@@ -125,9 +125,11 @@ To rebuild any backend, you need to install maven and then run this commands:
 
 And run usinge docker: 
 
-`docker build -t web-poker-room .`
-`docker rm room-poker`
-`docker run --name room-poker --env ORCHESTRATOR_IP="192.168.1.189" -p 8081:8081 -it room-poker`
+```
+docker build -t web-poker-room .
+docker rm room-poker
+docker run --name room-poker --env ORCHESTRATOR_IP="192.168.1.189" -p 8081:8081 -it room-poker
+```
 
 Also you can run using java:
 
@@ -137,7 +139,9 @@ Also you can run using java:
 
 To rebuild frontend you need to install node and then in frontend/newClient:
 
-`ng build --prod`
-`docker build -t web-poker-client .`
-`docker rm poker-client`
-`docker run --name poker-client -p 80:80 -it web-poker-client`
+```
+ng build --prod
+docker build -t web-poker-client .
+docker rm poker-client
+docker run --name poker-client -p 80:80 -it web-poker-client
+```
