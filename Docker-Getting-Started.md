@@ -107,7 +107,7 @@ _**In the future we move the parameters in bold font to Docker Secrets.**_
 
 https://hub.docker.com/repository/docker/alexander171294/web-poker-room
 
-## Client
+# Frontend
 
 We recommend you rebuild the client (changing environment.prod.ts file) and don't use the docker image, but for debug purposes you can use it:
 
@@ -115,3 +115,29 @@ We recommend you rebuild the client (changing environment.prod.ts file) and don'
 
 This image point to: http://web-poker.tandilserver.com:8083/ then for use local you need to edit hosts file (in linux /etc/hosts) to add the web-poker.tandilserver.com domain.
 
+# Rebuild
+
+### Backend
+
+To rebuild any backend, you need to install maven and then run this commands:
+
+`mvn clean package`
+
+And run usinge docker: 
+
+`docker build -t web-poker-room .`
+`docker rm room-poker`
+`docker run --name room-poker --env ORCHESTRATOR_IP="192.168.1.189" -p 8081:8081 -it room-poker`
+
+Also you can run using java:
+
+`java -jar target/room-0.0.1.jar`
+
+### Frontend
+
+To rebuild frontend you need to install node and then in frontend/newClient:
+
+`ng build --prod`
+`docker build -t web-poker-client .`
+`docker rm poker-client`
+`docker run --name poker-client -p 80:80 -it web-poker-client`
