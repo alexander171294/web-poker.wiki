@@ -31,7 +31,7 @@ In multi-instance mode we recommend disable flyway migration once the database i
 | **DB_PASSWORD** | your password |  | The password of database |
 | CORS | http://localhost:4200 |  | Allowed frontend domain |
 
-In the future we move the parameters in bold font to Docker Secrets.
+_**In the future we move the parameters in bold font to Docker Secrets.**_
 
 ### Example
 
