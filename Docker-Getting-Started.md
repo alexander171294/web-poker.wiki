@@ -61,7 +61,11 @@ This service is for registry and handle room servers.
 | **DB_USERNAME** | root | | username of database |
 | **DB_PASSWORD** | 321654987 | | password of database |
 
+_**In the future we move the parameters in bold font to Docker Secrets.**_
+
 ### Example
+
+`docker run --name orchestrator --env DB_URL="jdbc:mysql://192.168.1.189:3307/poker?autoReconnect=true&useSSL=false" -p 8082:8082 -p 8045:8045 -it alexander171294/web-poker-orchestrator`
 
 ## RoomServer
 
