@@ -95,9 +95,11 @@ This service represent a Sit n' Go room with one table, if you want to add table
 | DESCRIPTION | Testing server, description | | Description of this room (for example for detail game mode in the future). |
 | MIN_CHIPS_FOR_ACCESS | 250 | [number] | Minimum chips to deposit in room |
 | SERVER_PUBLIC_IP | 127.0.0.1 | [IPv4] | The public ip of this server for accesing |
-| **RECOVERY_EMAIL** | yourrecoveremail@gmail.com | [email] | If you restart the server and loss the password you can use this email for recover access |
+| **RECOVERY_EMAIL** | youremail@gmail.com | [email] | If you restart the server and loss the password you can use this email for recover access |
 | **ORCHESTRATOR_LISTEN_PORT** | 8045 | | The socket port of orchestrator |
 | **ORCHESTRATOR_IP** | 127.0.0.1 | [IPv4] | The internal orchestrator ip for server-to-server connection |
+
+_**In the future we move the parameters in bold font to Docker Secrets.**_
 
 ### Example
 
