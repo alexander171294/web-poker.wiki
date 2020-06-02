@@ -6,6 +6,8 @@ First of all, we recommend to you create an instance of mysql, for example:
 
 ## Api Server
 
+This service, expose an api to frontend login/signup/lobby and security protocols.
+
 ### Ports
 
 | Name | Port | Reason |
